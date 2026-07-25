@@ -20,7 +20,7 @@ This project is an interactive Power BI dashboard that analyzes global tech layo
 - Tooltips
 
 ## 📂 Project Files
-- total_laid_off.pbix
+- Global_Tech_Layoffs_Dashboard.pbix
 
 ## 📸 Dashboard Screenshots
 Screenshots will be added soon.
