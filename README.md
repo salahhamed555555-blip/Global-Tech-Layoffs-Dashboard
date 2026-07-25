@@ -23,7 +23,17 @@ This project is an interactive Power BI dashboard that analyzes global tech layo
 - Global_Tech_Layoffs_Dashboard.pbix
 
 ## 📸 Dashboard Screenshots
-Screenshots will be added soon.
+### Main Dashboard
+![Main Dashboard](images/dashboard.png)
+
+### Executive Summary
+![Executive Summary](images/executive-summary.png)
+
+### Company Details
+![Company Details](images/company-details.png)
+
+### Tooltip
+![Tooltip](images/tooltip.png)
 
 ## 👨‍💻 Author
 Salah Hamed
